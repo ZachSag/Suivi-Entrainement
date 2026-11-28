@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-11-27",
+    "lastAutoSync": "2026-11-28",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7311,6 +7311,22 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": -8,
       "activity_id": 25211035491
+    },
+    {
+      "date": "2026-11-27",
+      "name": "Zwift - Loopin Lava in Watopia",
+      "type": "virtual_ride",
+      "distance_km": 18.11,
+      "duration_min": 45.6,
+      "elevation_m": 211.0,
+      "avg_hr": 126,
+      "max_hr": 144,
+      "aerobic_te": 1.7999999523162842,
+      "anaerobic_te": 0.0,
+      "training_load": 23.15460205078125,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25219499149
     }
   ],
   "wellness_monthly": [
@@ -10557,14 +10573,26 @@ const trainingData = {
     },
     {
       "date": "2026-11-27",
-      "readiness_score": 67,
+      "readiness_score": 70,
       "sleep_score": 83,
       "level": "MODERATE",
       "hrv": 79,
       "hrv_weekly_avg": 74,
-      "acute_load": 556,
+      "acute_load": 585,
       "chronic_load": 492.0,
       "acwr": 1.13,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-11-28",
+      "readiness_score": 67,
+      "sleep_score": 85,
+      "level": "MODERATE",
+      "hrv": 75,
+      "hrv_weekly_avg": 76,
+      "acute_load": 485,
+      "chronic_load": 491.8,
+      "acwr": 0.99,
       "acwr_status": "OPTIMAL"
     }
   ],
@@ -12086,10 +12114,18 @@ const trainingData = {
     {
       "date": "2026-11-27",
       "resting_hr": 53,
-      "stress_avg": 19,
-      "body_battery_charged": 50,
-      "body_battery_drained": 21,
-      "steps": 1055
+      "stress_avg": 42,
+      "body_battery_charged": 52,
+      "body_battery_drained": 92,
+      "steps": 6995
+    },
+    {
+      "date": "2026-11-28",
+      "resting_hr": 53,
+      "stress_avg": 11,
+      "body_battery_charged": 88,
+      "body_battery_drained": 4,
+      "steps": 160
     }
   ]
 };
