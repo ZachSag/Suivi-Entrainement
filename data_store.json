@@ -2,7 +2,7 @@
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-11-29",
+    "lastAutoSync": "2026-12-01",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7346,6 +7346,38 @@
       "rpe": null,
       "body_battery_diff": -11,
       "activity_id": 25237989649
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Nat. piscine",
+      "type": "Natation",
+      "distance_km": 1.65,
+      "duration_min": 35.3,
+      "elevation_m": 0,
+      "avg_hr": 136,
+      "max_hr": 167,
+      "aerobic_te": 3.0,
+      "anaerobic_te": 2.0999999046325684,
+      "training_load": 113.52226257324219,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25240049365
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Course à pied sur piste",
+      "type": "Course (piste)",
+      "distance_km": 9.15,
+      "duration_min": 41.3,
+      "elevation_m": 0,
+      "avg_hr": 155,
+      "max_hr": 189,
+      "aerobic_te": 3.200000047683716,
+      "anaerobic_te": 2.0999999046325684,
+      "training_load": 133.5550537109375,
+      "rpe": null,
+      "body_battery_diff": -9,
+      "activity_id": 25250996035
     }
   ],
   "wellness_monthly": [
@@ -10616,15 +10648,39 @@
     },
     {
       "date": "2026-11-29",
-      "readiness_score": 69,
+      "readiness_score": 63,
       "sleep_score": 95,
       "level": "MODERATE",
       "hrv": 84,
       "hrv_weekly_avg": 78,
-      "acute_load": 569,
+      "acute_load": 714,
       "chronic_load": 494.6,
       "acwr": 1.15,
       "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-11-30",
+      "readiness_score": 68,
+      "sleep_score": 87,
+      "level": "MODERATE",
+      "hrv": 85,
+      "hrv_weekly_avg": 78,
+      "acute_load": 769,
+      "chronic_load": 504.4,
+      "acwr": 1.52,
+      "acwr_status": "HIGH"
+    },
+    {
+      "date": "2026-12-01",
+      "readiness_score": null,
+      "sleep_score": null,
+      "level": null,
+      "hrv": null,
+      "hrv_weekly_avg": null,
+      "acute_load": null,
+      "chronic_load": null,
+      "acwr": null,
+      "acwr_status": null
     }
   ],
   "fitness_age_recent": [
@@ -12161,10 +12217,26 @@
     {
       "date": "2026-11-29",
       "resting_hr": 52,
-      "stress_avg": 13,
-      "body_battery_charged": 72,
-      "body_battery_drained": 34,
-      "steps": 8816
+      "stress_avg": 26,
+      "body_battery_charged": 94,
+      "body_battery_drained": 76,
+      "steps": 11891
+    },
+    {
+      "date": "2026-11-30",
+      "resting_hr": 51,
+      "stress_avg": 35,
+      "body_battery_charged": 54,
+      "body_battery_drained": 78,
+      "steps": 15079
+    },
+    {
+      "date": "2026-12-01",
+      "resting_hr": null,
+      "stress_avg": null,
+      "body_battery_charged": null,
+      "body_battery_drained": null,
+      "steps": null
     }
   ]
 }
