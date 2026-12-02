@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-01",
+    "lastAutoSync": "2026-12-02",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7391,6 +7391,38 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": -9,
       "activity_id": 25250996035
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Musculation",
+      "type": "Entraînement aux poids",
+      "distance_km": 0.0,
+      "duration_min": 43.8,
+      "elevation_m": 0,
+      "avg_hr": 111,
+      "max_hr": 144,
+      "aerobic_te": 1.2000000476837158,
+      "anaerobic_te": 0.0,
+      "training_load": 15.211074829101562,
+      "rpe": null,
+      "body_battery_diff": -3,
+      "activity_id": 25262183999
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Zwift - Beach Island Loop in Watopia",
+      "type": "virtual_ride",
+      "distance_km": 20.55,
+      "duration_min": 43.1,
+      "elevation_m": 84.0,
+      "avg_hr": 122,
+      "max_hr": 139,
+      "aerobic_te": 1.7999999523162842,
+      "anaerobic_te": 0.0,
+      "training_load": 23.7926025390625,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25261856438
     }
   ],
   "wellness_monthly": [
@@ -10685,6 +10717,18 @@ const trainingData = {
     },
     {
       "date": "2026-12-01",
+      "readiness_score": 87,
+      "sleep_score": 92,
+      "level": "HIGH",
+      "hrv": 75,
+      "hrv_weekly_avg": 79,
+      "acute_load": 687,
+      "chronic_load": 510.9,
+      "acwr": 1.34,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-02",
       "readiness_score": null,
       "sleep_score": null,
       "level": null,
@@ -12238,17 +12282,25 @@ const trainingData = {
     {
       "date": "2026-11-30",
       "resting_hr": 51,
-      "stress_avg": 35,
-      "body_battery_charged": 54,
-      "body_battery_drained": 78,
-      "steps": 15079
+      "stress_avg": 34,
+      "body_battery_charged": 79,
+      "body_battery_drained": 86,
+      "steps": 15700
     },
     {
       "date": "2026-12-01",
-      "resting_hr": null,
-      "stress_avg": null,
-      "body_battery_charged": null,
-      "body_battery_drained": null,
+      "resting_hr": 53,
+      "stress_avg": 34,
+      "body_battery_charged": 72,
+      "body_battery_drained": 77,
+      "steps": 7986
+    },
+    {
+      "date": "2026-12-02",
+      "resting_hr": 53,
+      "stress_avg": 6,
+      "body_battery_charged": 24,
+      "body_battery_drained": 0,
       "steps": null
     }
   ]
