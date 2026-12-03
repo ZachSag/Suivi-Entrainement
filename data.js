@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-02",
+    "lastAutoSync": "2026-12-03",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7423,6 +7423,22 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25261856438
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Saguenay Course à pied",
+      "type": "Course à pied",
+      "distance_km": 4.2,
+      "duration_min": 23.7,
+      "elevation_m": 26.0,
+      "avg_hr": 141,
+      "max_hr": 165,
+      "aerobic_te": 2.4000000953674316,
+      "anaerobic_te": 0.0,
+      "training_load": 49.70927429199219,
+      "rpe": null,
+      "body_battery_diff": -4,
+      "activity_id": 25273026886
     }
   ],
   "wellness_monthly": [
@@ -10729,15 +10745,27 @@ const trainingData = {
     },
     {
       "date": "2026-12-02",
-      "readiness_score": null,
-      "sleep_score": null,
-      "level": null,
-      "hrv": null,
-      "hrv_weekly_avg": null,
-      "acute_load": null,
-      "chronic_load": null,
-      "acwr": null,
-      "acwr_status": null
+      "readiness_score": 75,
+      "sleep_score": 86,
+      "level": "HIGH",
+      "hrv": 73,
+      "hrv_weekly_avg": 78,
+      "acute_load": 613,
+      "chronic_load": 514.5,
+      "acwr": 1.19,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-03",
+      "readiness_score": 21,
+      "sleep_score": 39,
+      "level": "POOR",
+      "hrv": 59,
+      "hrv_weekly_avg": 75,
+      "acute_load": 492,
+      "chronic_load": 513.7,
+      "acwr": 0.96,
+      "acwr_status": "OPTIMAL"
     }
   ],
   "fitness_age_recent": [
@@ -12297,11 +12325,19 @@ const trainingData = {
     },
     {
       "date": "2026-12-02",
-      "resting_hr": 53,
-      "stress_avg": 6,
-      "body_battery_charged": 24,
-      "body_battery_drained": 0,
-      "steps": null
+      "resting_hr": 48,
+      "stress_avg": 41,
+      "body_battery_charged": 60,
+      "body_battery_drained": 84,
+      "steps": 12234
+    },
+    {
+      "date": "2026-12-03",
+      "resting_hr": 54,
+      "stress_avg": 24,
+      "body_battery_charged": 37,
+      "body_battery_drained": 4,
+      "steps": 254
     }
   ]
 };
