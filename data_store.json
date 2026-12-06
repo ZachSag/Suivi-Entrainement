@@ -2,7 +2,7 @@
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-05",
+    "lastAutoSync": "2026-12-06",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7426,6 +7426,22 @@
       "rpe": null,
       "body_battery_diff": -4,
       "activity_id": 25273026886
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "type": "virtual_ride",
+      "distance_km": 16.38,
+      "duration_min": 35.9,
+      "elevation_m": 26.0,
+      "avg_hr": 118,
+      "max_hr": 130,
+      "aerobic_te": 0.800000011920929,
+      "anaerobic_te": 0.0,
+      "training_load": 10.927444458007812,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25303915706
     }
   ],
   "wellness_monthly": [
@@ -10773,9 +10789,21 @@
       "level": "LOW",
       "hrv": 70,
       "hrv_weekly_avg": 74,
-      "acute_load": 307,
+      "acute_load": 321,
       "chronic_load": 502.3,
       "acwr": 0.61,
+      "acwr_status": "LOW"
+    },
+    {
+      "date": "2026-12-06",
+      "readiness_score": 81,
+      "sleep_score": 91,
+      "level": "HIGH",
+      "hrv": 78,
+      "hrv_weekly_avg": 73,
+      "acute_load": 239,
+      "chronic_load": 492.9,
+      "acwr": 0.48,
       "acwr_status": "LOW"
     }
   ],
@@ -12361,10 +12389,18 @@
     {
       "date": "2026-12-05",
       "resting_hr": 53,
-      "stress_avg": 12,
-      "body_battery_charged": 68,
-      "body_battery_drained": 3,
-      "steps": 135
+      "stress_avg": 29,
+      "body_battery_charged": 72,
+      "body_battery_drained": 76,
+      "steps": 3068
+    },
+    {
+      "date": "2026-12-06",
+      "resting_hr": 51,
+      "stress_avg": 7,
+      "body_battery_charged": 81,
+      "body_battery_drained": 0,
+      "steps": 50
     }
   ]
 }
