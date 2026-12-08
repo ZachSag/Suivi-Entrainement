@@ -2,7 +2,7 @@
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-06",
+    "lastAutoSync": "2026-12-08",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7442,6 +7442,86 @@
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25303915706
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Zwift - Tempus Fugit in Watopia",
+      "type": "virtual_ride",
+      "distance_km": 12.01,
+      "duration_min": 25.4,
+      "elevation_m": 20.0,
+      "avg_hr": 115,
+      "max_hr": 131,
+      "aerobic_te": 0.8999999761581421,
+      "anaerobic_te": 0.0,
+      "training_load": 12.39129638671875,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25315248939
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Nat. piscine",
+      "type": "Natation",
+      "distance_km": 1.8,
+      "duration_min": 39.2,
+      "elevation_m": 0,
+      "avg_hr": 121,
+      "max_hr": 147,
+      "aerobic_te": 2.0999999046325684,
+      "anaerobic_te": 0.0,
+      "training_load": 30.19134521484375,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25314799667
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Zwift - London Flat in London",
+      "type": "virtual_ride",
+      "distance_km": 9.73,
+      "duration_min": 20.5,
+      "elevation_m": 89.0,
+      "avg_hr": 121,
+      "max_hr": 135,
+      "aerobic_te": 1.399999976158142,
+      "anaerobic_te": 0.0,
+      "training_load": 18.0284423828125,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25314242963
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Zwiftmas 6/24",
+      "type": "virtual_ride",
+      "distance_km": 13.61,
+      "duration_min": 30.3,
+      "elevation_m": 76.0,
+      "avg_hr": 125,
+      "max_hr": 138,
+      "aerobic_te": 1.100000023841858,
+      "anaerobic_te": 0.0,
+      "training_load": 14.25982666015625,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25325941731
+    },
+    {
+      "date": "2026-12-07",
+      "name": "Zwiftmas 7/24",
+      "type": "virtual_ride",
+      "distance_km": 13.73,
+      "duration_min": 30.3,
+      "elevation_m": 146.0,
+      "avg_hr": 123,
+      "max_hr": 154,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.0,
+      "training_load": 27.060211181640625,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25325342379
     }
   ],
   "wellness_monthly": [
@@ -10796,15 +10876,39 @@
     },
     {
       "date": "2026-12-06",
-      "readiness_score": 81,
+      "readiness_score": 75,
       "sleep_score": 91,
       "level": "HIGH",
       "hrv": 78,
       "hrv_weekly_avg": 73,
-      "acute_load": 239,
+      "acute_load": 316,
       "chronic_load": 492.9,
       "acwr": 0.48,
       "acwr_status": "LOW"
+    },
+    {
+      "date": "2026-12-07",
+      "readiness_score": 82,
+      "sleep_score": 83,
+      "level": "HIGH",
+      "hrv": 85,
+      "hrv_weekly_avg": 73,
+      "acute_load": 242,
+      "chronic_load": 483.9,
+      "acwr": 0.5,
+      "acwr_status": "LOW"
+    },
+    {
+      "date": "2026-12-08",
+      "readiness_score": null,
+      "sleep_score": null,
+      "level": null,
+      "hrv": null,
+      "hrv_weekly_avg": null,
+      "acute_load": null,
+      "chronic_load": null,
+      "acwr": null,
+      "acwr_status": null
     }
   ],
   "fitness_age_recent": [
@@ -12397,10 +12501,26 @@
     {
       "date": "2026-12-06",
       "resting_hr": 51,
-      "stress_avg": 7,
-      "body_battery_charged": 81,
-      "body_battery_drained": 0,
-      "steps": 50
+      "stress_avg": 30,
+      "body_battery_charged": 91,
+      "body_battery_drained": 80,
+      "steps": 4363
+    },
+    {
+      "date": "2026-12-07",
+      "resting_hr": 49,
+      "stress_avg": 18,
+      "body_battery_charged": 69,
+      "body_battery_drained": 23,
+      "steps": 1363
+    },
+    {
+      "date": "2026-12-08",
+      "resting_hr": null,
+      "stress_avg": null,
+      "body_battery_charged": null,
+      "body_battery_drained": null,
+      "steps": null
     }
   ]
 }
