@@ -10888,27 +10888,27 @@
     },
     {
       "date": "2026-12-07",
-      "readiness_score": 82,
+      "readiness_score": 78,
       "sleep_score": 83,
       "level": "HIGH",
       "hrv": 85,
       "hrv_weekly_avg": 73,
-      "acute_load": 242,
+      "acute_load": 295,
       "chronic_load": 483.9,
       "acwr": 0.5,
       "acwr_status": "LOW"
     },
     {
       "date": "2026-12-08",
-      "readiness_score": null,
-      "sleep_score": null,
-      "level": null,
-      "hrv": null,
-      "hrv_weekly_avg": null,
-      "acute_load": null,
-      "chronic_load": null,
-      "acwr": null,
-      "acwr_status": null
+      "readiness_score": 86,
+      "sleep_score": 83,
+      "level": "HIGH",
+      "hrv": 90,
+      "hrv_weekly_avg": 75,
+      "acute_load": 219,
+      "chronic_load": 474.4,
+      "acwr": 0.46,
+      "acwr_status": "LOW"
     }
   ],
   "fitness_age_recent": [
@@ -12509,18 +12509,18 @@
     {
       "date": "2026-12-07",
       "resting_hr": 49,
-      "stress_avg": 18,
-      "body_battery_charged": 69,
-      "body_battery_drained": 23,
-      "steps": 1363
+      "stress_avg": 31,
+      "body_battery_charged": 94,
+      "body_battery_drained": 82,
+      "steps": 5723
     },
     {
       "date": "2026-12-08",
-      "resting_hr": null,
-      "stress_avg": null,
-      "body_battery_charged": null,
-      "body_battery_drained": null,
-      "steps": null
+      "resting_hr": 49,
+      "stress_avg": 23,
+      "body_battery_charged": 59,
+      "body_battery_drained": 38,
+      "steps": 1207
     }
   ]
 }
