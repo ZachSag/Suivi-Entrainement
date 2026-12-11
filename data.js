@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-10",
+    "lastAutoSync": "2026-12-11",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7599,6 +7599,22 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25347384887
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Zwift - Double Sweet Anchor",
+      "type": "virtual_ride",
+      "distance_km": 37.31,
+      "duration_min": 71.5,
+      "elevation_m": 59.0,
+      "avg_hr": 136,
+      "max_hr": 165,
+      "aerobic_te": 2.5999999046325684,
+      "anaerobic_te": 0.0,
+      "training_load": 59.14189147949219,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25357850278
     }
   ],
   "wellness_monthly": [
@@ -11001,6 +11017,18 @@ const trainingData = {
     },
     {
       "date": "2026-12-10",
+      "readiness_score": 59,
+      "sleep_score": 78,
+      "level": "MODERATE",
+      "hrv": 76,
+      "hrv_weekly_avg": 78,
+      "acute_load": 313,
+      "chronic_load": 462.6,
+      "acwr": 0.68,
+      "acwr_status": "LOW"
+    },
+    {
+      "date": "2026-12-11",
       "readiness_score": null,
       "sleep_score": null,
       "level": null,
@@ -12626,13 +12654,21 @@ const trainingData = {
     {
       "date": "2026-12-09",
       "resting_hr": 53,
-      "stress_avg": 29,
-      "body_battery_charged": 56,
-      "body_battery_drained": 39,
-      "steps": 4757
+      "stress_avg": 34,
+      "body_battery_charged": 63,
+      "body_battery_drained": 65,
+      "steps": 7884
     },
     {
       "date": "2026-12-10",
+      "resting_hr": 53,
+      "stress_avg": 31,
+      "body_battery_charged": 63,
+      "body_battery_drained": 65,
+      "steps": 4996
+    },
+    {
+      "date": "2026-12-11",
       "resting_hr": null,
       "stress_avg": null,
       "body_battery_charged": null,
