@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-12",
+    "lastAutoSync": "2026-12-13",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7615,6 +7615,102 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25357850278
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Zwiftmas 4/24",
+      "type": "virtual_ride",
+      "distance_km": 7.22,
+      "duration_min": 19.2,
+      "elevation_m": 146.0,
+      "avg_hr": 145,
+      "max_hr": 175,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.0,
+      "training_load": 27.65380859375,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25376278909
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Zwiftmas 3/24",
+      "type": "virtual_ride",
+      "distance_km": 10.66,
+      "duration_min": 25.5,
+      "elevation_m": 78.0,
+      "avg_hr": 138,
+      "max_hr": 149,
+      "aerobic_te": 1.5,
+      "anaerobic_te": 0.0,
+      "training_load": 19.619461059570312,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25376131568
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Zwiftmas 12/24 - Commenc le 2e film",
+      "type": "virtual_ride",
+      "distance_km": 14.91,
+      "duration_min": 28.8,
+      "elevation_m": 72.0,
+      "avg_hr": 134,
+      "max_hr": 149,
+      "aerobic_te": 1.600000023841858,
+      "anaerobic_te": 0.0,
+      "training_load": 20.70941162109375,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25375931644
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Zwiftmas 10/24",
+      "type": "virtual_ride",
+      "distance_km": 12.67,
+      "duration_min": 25.1,
+      "elevation_m": 54.0,
+      "avg_hr": 139,
+      "max_hr": 159,
+      "aerobic_te": 1.600000023841858,
+      "anaerobic_te": 0.0,
+      "training_load": 20.910385131835938,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25375674163
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Zwift 9/24",
+      "type": "virtual_ride",
+      "distance_km": 13.3,
+      "duration_min": 27.6,
+      "elevation_m": 49.0,
+      "avg_hr": 137,
+      "max_hr": 150,
+      "aerobic_te": 1.399999976158142,
+      "anaerobic_te": 0.0,
+      "training_load": 18.446762084960938,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25375442671
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Zwift - Lutece Express in Paris",
+      "type": "virtual_ride",
+      "distance_km": 10.05,
+      "duration_min": 24.4,
+      "elevation_m": 60.0,
+      "avg_hr": 124,
+      "max_hr": 140,
+      "aerobic_te": 0.800000011920929,
+      "anaerobic_te": 0.0,
+      "training_load": 11.166458129882812,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25375188677
     }
   ],
   "wellness_monthly": [
@@ -11041,6 +11137,18 @@ const trainingData = {
     },
     {
       "date": "2026-12-12",
+      "readiness_score": 52,
+      "sleep_score": 79,
+      "level": "MODERATE",
+      "hrv": 68,
+      "hrv_weekly_avg": 77,
+      "acute_load": 371,
+      "chronic_load": 452.5,
+      "acwr": 0.82,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-13",
       "readiness_score": null,
       "sleep_score": null,
       "level": null,
@@ -12682,13 +12790,21 @@ const trainingData = {
     {
       "date": "2026-12-11",
       "resting_hr": 54,
-      "stress_avg": 24,
+      "stress_avg": 39,
       "body_battery_charged": 49,
-      "body_battery_drained": 19,
-      "steps": 1219
+      "body_battery_drained": 75,
+      "steps": 6466
     },
     {
       "date": "2026-12-12",
+      "resting_hr": 55,
+      "stress_avg": 28,
+      "body_battery_charged": 61,
+      "body_battery_drained": 2,
+      "steps": 567
+    },
+    {
+      "date": "2026-12-13",
       "resting_hr": null,
       "stress_avg": null,
       "body_battery_charged": null,
