@@ -2,7 +2,7 @@
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-14",
+    "lastAutoSync": "2026-12-15",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7762,6 +7762,22 @@
       "rpe": null,
       "body_battery_diff": -5,
       "activity_id": 25384134186
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Course en salle",
+      "type": "indoor_running",
+      "distance_km": 8.04,
+      "duration_min": 43.4,
+      "elevation_m": 0,
+      "avg_hr": 150,
+      "max_hr": 168,
+      "aerobic_te": 3.200000047683716,
+      "anaerobic_te": 1.600000023841858,
+      "training_load": 109.99237060546875,
+      "rpe": null,
+      "body_battery_diff": -9,
+      "activity_id": 25398039719
     }
   ],
   "wellness_monthly": [
@@ -11212,6 +11228,18 @@
     },
     {
       "date": "2026-12-14",
+      "readiness_score": 53,
+      "sleep_score": 79,
+      "level": "MODERATE",
+      "hrv": 79,
+      "hrv_weekly_avg": 74,
+      "acute_load": 616,
+      "chronic_load": 461.8,
+      "acwr": 1.33,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-15",
       "readiness_score": null,
       "sleep_score": null,
       "level": null,
@@ -12869,17 +12897,25 @@
     {
       "date": "2026-12-13",
       "resting_hr": 54,
-      "stress_avg": 25,
-      "body_battery_charged": 60,
-      "body_battery_drained": 24,
-      "steps": 4838
+      "stress_avg": 30,
+      "body_battery_charged": 69,
+      "body_battery_drained": 54,
+      "steps": 6771
     },
     {
       "date": "2026-12-14",
-      "resting_hr": null,
-      "stress_avg": null,
-      "body_battery_charged": null,
-      "body_battery_drained": null,
+      "resting_hr": 53,
+      "stress_avg": 34,
+      "body_battery_charged": 86,
+      "body_battery_drained": 74,
+      "steps": 13520
+    },
+    {
+      "date": "2026-12-15",
+      "resting_hr": 58,
+      "stress_avg": 28,
+      "body_battery_charged": 5,
+      "body_battery_drained": 0,
       "steps": null
     }
   ]
