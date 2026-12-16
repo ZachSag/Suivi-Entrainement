@@ -11313,15 +11313,15 @@ const trainingData = {
     },
     {
       "date": "2026-12-16",
-      "readiness_score": null,
-      "sleep_score": null,
-      "level": null,
-      "hrv": null,
-      "hrv_weekly_avg": null,
-      "acute_load": null,
-      "chronic_load": null,
-      "acwr": null,
-      "acwr_status": null
+      "readiness_score": 71,
+      "sleep_score": 85,
+      "level": "MODERATE",
+      "hrv": 73,
+      "hrv_weekly_avg": 71,
+      "acute_load": 482,
+      "chronic_load": 466.5,
+      "acwr": 1.03,
+      "acwr_status": "OPTIMAL"
     }
   ],
   "fitness_age_recent": [
@@ -12986,18 +12986,18 @@ const trainingData = {
     {
       "date": "2026-12-15",
       "resting_hr": 54,
-      "stress_avg": 42,
-      "body_battery_charged": 49,
-      "body_battery_drained": 71,
-      "steps": 7614
+      "stress_avg": 40,
+      "body_battery_charged": 67,
+      "body_battery_drained": 72,
+      "steps": 7653
     },
     {
       "date": "2026-12-16",
-      "resting_hr": null,
-      "stress_avg": null,
-      "body_battery_charged": null,
-      "body_battery_drained": null,
-      "steps": null
+      "resting_hr": 54,
+      "stress_avg": 33,
+      "body_battery_charged": 59,
+      "body_battery_drained": 14,
+      "steps": 3638
     }
   ]
 };
