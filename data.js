@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-15",
+    "lastAutoSync": "2026-12-16",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7791,6 +7791,54 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": -9,
       "activity_id": 25398039719
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Saguenay Course à pied",
+      "type": "Course à pied",
+      "distance_km": 1.52,
+      "duration_min": 10.0,
+      "elevation_m": 3.0,
+      "avg_hr": 128,
+      "max_hr": 145,
+      "aerobic_te": 1.2000000476837158,
+      "anaerobic_te": 0.0,
+      "training_load": 15.109405517578125,
+      "rpe": null,
+      "body_battery_diff": -2,
+      "activity_id": 25409708067
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Musculation",
+      "type": "Entraînement aux poids",
+      "distance_km": 0.0,
+      "duration_min": 29.6,
+      "elevation_m": 0,
+      "avg_hr": 113,
+      "max_hr": 138,
+      "aerobic_te": 1.0,
+      "anaerobic_te": 0.0,
+      "training_load": 12.446746826171875,
+      "rpe": null,
+      "body_battery_diff": -2,
+      "activity_id": 25408396246
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Zwiftmas 15/24",
+      "type": "virtual_ride",
+      "distance_km": 11.38,
+      "duration_min": 29.0,
+      "elevation_m": 92.0,
+      "avg_hr": 115,
+      "max_hr": 136,
+      "aerobic_te": 0.8999999761581421,
+      "anaerobic_te": 0.0,
+      "training_load": 11.73626708984375,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25408146349
     }
   ],
   "wellness_monthly": [
@@ -11253,6 +11301,18 @@ const trainingData = {
     },
     {
       "date": "2026-12-15",
+      "readiness_score": 68,
+      "sleep_score": 84,
+      "level": "MODERATE",
+      "hrv": 67,
+      "hrv_weekly_avg": 71,
+      "acute_load": 576,
+      "chronic_load": 465.9,
+      "acwr": 1.24,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-16",
       "readiness_score": null,
       "sleep_score": null,
       "level": null,
@@ -12925,10 +12985,18 @@ const trainingData = {
     },
     {
       "date": "2026-12-15",
-      "resting_hr": 58,
-      "stress_avg": 28,
-      "body_battery_charged": 5,
-      "body_battery_drained": 0,
+      "resting_hr": 54,
+      "stress_avg": 42,
+      "body_battery_charged": 49,
+      "body_battery_drained": 71,
+      "steps": 7614
+    },
+    {
+      "date": "2026-12-16",
+      "resting_hr": null,
+      "stress_avg": null,
+      "body_battery_charged": null,
+      "body_battery_drained": null,
       "steps": null
     }
   ]
