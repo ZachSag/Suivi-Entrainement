@@ -2,7 +2,7 @@
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-16",
+    "lastAutoSync": "2026-12-17",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7826,6 +7826,22 @@
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25408146349
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Volley-ball",
+      "type": "Volleyball",
+      "distance_km": 0.61,
+      "duration_min": 7.6,
+      "elevation_m": 0,
+      "avg_hr": 144,
+      "max_hr": 191,
+      "aerobic_te": 3.200000047683716,
+      "anaerobic_te": 3.4000000953674316,
+      "training_load": 208.13580322265625,
+      "rpe": null,
+      "body_battery_diff": -7,
+      "activity_id": 25419206568
     }
   ],
   "wellness_monthly": [
@@ -11300,14 +11316,26 @@
     },
     {
       "date": "2026-12-16",
-      "readiness_score": 71,
+      "readiness_score": 11,
       "sleep_score": 85,
-      "level": "MODERATE",
+      "level": "POOR",
       "hrv": 73,
       "hrv_weekly_avg": 71,
-      "acute_load": 482,
+      "acute_load": 747,
       "chronic_load": 466.5,
       "acwr": 1.03,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-17",
+      "readiness_score": 1,
+      "sleep_score": 35,
+      "level": "POOR",
+      "hrv": 65,
+      "hrv_weekly_avg": 70,
+      "acute_load": 634,
+      "chronic_load": 472.5,
+      "acwr": 1.34,
       "acwr_status": "OPTIMAL"
     }
   ],
@@ -12981,10 +13009,18 @@
     {
       "date": "2026-12-16",
       "resting_hr": 54,
-      "stress_avg": 33,
-      "body_battery_charged": 59,
-      "body_battery_drained": 14,
-      "steps": 3638
+      "stress_avg": 36,
+      "body_battery_charged": 68,
+      "body_battery_drained": 77,
+      "steps": 15217
+    },
+    {
+      "date": "2026-12-17",
+      "resting_hr": 53,
+      "stress_avg": 23,
+      "body_battery_charged": 33,
+      "body_battery_drained": 5,
+      "steps": 110
     }
   ]
 }
