@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-18",
+    "lastAutoSync": "2026-12-19",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7855,6 +7855,22 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": -7,
       "activity_id": 25419206568
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Zwiftmas ?/24",
+      "type": "virtual_ride",
+      "distance_km": 14.21,
+      "duration_min": 34.7,
+      "elevation_m": 146.0,
+      "avg_hr": 120,
+      "max_hr": 143,
+      "aerobic_te": 1.2000000476837158,
+      "anaerobic_te": 0.0,
+      "training_load": 15.337127685546875,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25444965955
     }
   ],
   "wellness_monthly": [
@@ -11353,14 +11369,26 @@ const trainingData = {
     },
     {
       "date": "2026-12-18",
-      "readiness_score": 19,
-      "sleep_score": 72,
-      "level": "POOR",
+      "readiness_score": 42,
+      "sleep_score": 73,
+      "level": "LOW",
       "hrv": 64,
       "hrv_weekly_avg": 68,
       "acute_load": 527,
       "chronic_load": 474.4,
       "acwr": 1.11,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-19",
+      "readiness_score": 13,
+      "sleep_score": 58,
+      "level": "POOR",
+      "hrv": 52,
+      "hrv_weekly_avg": 66,
+      "acute_load": 432,
+      "chronic_load": 472.9,
+      "acwr": 0.91,
       "acwr_status": "OPTIMAL"
     }
   ],
@@ -13050,10 +13078,18 @@ const trainingData = {
     {
       "date": "2026-12-18",
       "resting_hr": 54,
-      "stress_avg": 21,
-      "body_battery_charged": 46,
-      "body_battery_drained": 9,
-      "steps": 849
+      "stress_avg": 47,
+      "body_battery_charged": 52,
+      "body_battery_drained": 63,
+      "steps": 4719
+    },
+    {
+      "date": "2026-12-19",
+      "resting_hr": 58,
+      "stress_avg": 32,
+      "body_battery_charged": 31,
+      "body_battery_drained": 0,
+      "steps": 11
     }
   ]
 };
