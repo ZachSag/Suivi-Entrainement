@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-20",
+    "lastAutoSync": "2026-12-21",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7871,6 +7871,70 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25444965955
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Zwift - Intervals",
+      "type": "virtual_ride",
+      "distance_km": 14.62,
+      "duration_min": 33.4,
+      "elevation_m": 61.0,
+      "avg_hr": 131,
+      "max_hr": 151,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.0,
+      "training_load": 25.490036010742188,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25458122161
+    },
+    {
+      "date": "2026-12-20",
+      "name": "Nat. piscine",
+      "type": "Natation",
+      "distance_km": 1.5,
+      "duration_min": 30.5,
+      "elevation_m": 0,
+      "avg_hr": 130,
+      "max_hr": 167,
+      "aerobic_te": 2.5999999046325684,
+      "anaerobic_te": 1.600000023841858,
+      "training_load": 76.05616760253906,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25457667278
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Zwiftmas 21/24",
+      "type": "virtual_ride",
+      "distance_km": 13.41,
+      "duration_min": 30.2,
+      "elevation_m": 164.0,
+      "avg_hr": 135,
+      "max_hr": 158,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.0,
+      "training_load": 26.458480834960938,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25465068174
+    },
+    {
+      "date": "2026-12-21",
+      "name": "ZZwiftmas 20/24",
+      "type": "virtual_ride",
+      "distance_km": 13.36,
+      "duration_min": 30.1,
+      "elevation_m": 71.0,
+      "avg_hr": 117,
+      "max_hr": 138,
+      "aerobic_te": 1.2000000476837158,
+      "anaerobic_te": 0.0,
+      "training_load": 15.654861450195312,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25464696885
     }
   ],
   "wellness_monthly": [
@@ -11393,15 +11457,27 @@ const trainingData = {
     },
     {
       "date": "2026-12-20",
-      "readiness_score": 31,
+      "readiness_score": 25,
       "sleep_score": 72,
       "level": "LOW",
       "hrv": 51,
       "hrv_weekly_avg": 64,
-      "acute_load": 358,
+      "acute_load": 487,
       "chronic_load": 468.8,
       "acwr": 0.76,
       "acwr_status": "LOW"
+    },
+    {
+      "date": "2026-12-21",
+      "readiness_score": 59,
+      "sleep_score": 93,
+      "level": "MODERATE",
+      "hrv": 59,
+      "hrv_weekly_avg": 61,
+      "acute_load": 388,
+      "chronic_load": 465.9,
+      "acwr": 0.83,
+      "acwr_status": "OPTIMAL"
     }
   ],
   "fitness_age_recent": [
@@ -13105,11 +13181,19 @@ const trainingData = {
     },
     {
       "date": "2026-12-20",
-      "resting_hr": null,
-      "stress_avg": null,
-      "body_battery_charged": null,
-      "body_battery_drained": null,
-      "steps": null
+      "resting_hr": 58,
+      "stress_avg": 36,
+      "body_battery_charged": 49,
+      "body_battery_drained": 38,
+      "steps": 2473
+    },
+    {
+      "date": "2026-12-21",
+      "resting_hr": 56,
+      "stress_avg": 15,
+      "body_battery_charged": 68,
+      "body_battery_drained": 2,
+      "steps": 85
     }
   ]
 };
