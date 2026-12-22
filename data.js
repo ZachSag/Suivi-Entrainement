@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-21",
+    "lastAutoSync": "2026-12-22",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -7935,6 +7935,38 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25464696885
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Course en salle",
+      "type": "indoor_running",
+      "distance_km": 5.6,
+      "duration_min": 28.4,
+      "elevation_m": 0,
+      "avg_hr": 161,
+      "max_hr": 192,
+      "aerobic_te": 3.299999952316284,
+      "anaerobic_te": 2.5999999046325684,
+      "training_load": 159.35581970214844,
+      "rpe": null,
+      "body_battery_diff": -8,
+      "activity_id": 25467566501
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Nat. piscine",
+      "type": "Natation",
+      "distance_km": 1.45,
+      "duration_min": 31.1,
+      "elevation_m": 0,
+      "avg_hr": 131,
+      "max_hr": 160,
+      "aerobic_te": 2.4000000953674316,
+      "anaerobic_te": 1.100000023841858,
+      "training_load": 61.50636291503906,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25472705118
     }
   ],
   "wellness_monthly": [
@@ -11469,14 +11501,26 @@ const trainingData = {
     },
     {
       "date": "2026-12-21",
-      "readiness_score": 59,
+      "readiness_score": 26,
       "sleep_score": 93,
-      "level": "MODERATE",
+      "level": "LOW",
       "hrv": 59,
       "hrv_weekly_avg": 61,
-      "acute_load": 388,
+      "acute_load": 645,
       "chronic_load": 465.9,
       "acwr": 0.83,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-22",
+      "readiness_score": 42,
+      "sleep_score": 87,
+      "level": "LOW",
+      "hrv": 66,
+      "hrv_weekly_avg": 61,
+      "acute_load": 599,
+      "chronic_load": 470.7,
+      "acwr": 1.27,
       "acwr_status": "OPTIMAL"
     }
   ],
@@ -13190,10 +13234,18 @@ const trainingData = {
     {
       "date": "2026-12-21",
       "resting_hr": 56,
+      "stress_avg": 32,
+      "body_battery_charged": 84,
+      "body_battery_drained": 66,
+      "steps": 9376
+    },
+    {
+      "date": "2026-12-22",
+      "resting_hr": 55,
       "stress_avg": 15,
-      "body_battery_charged": 68,
-      "body_battery_drained": 2,
-      "steps": 85
+      "body_battery_charged": 51,
+      "body_battery_drained": 1,
+      "steps": 194
     }
   ]
 };
