@@ -2,7 +2,7 @@
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-25",
+    "lastAutoSync": "2026-12-26",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -8082,6 +8082,38 @@
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25503201998
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Saguenay Course à pied",
+      "type": "Course à pied",
+      "distance_km": 4.44,
+      "duration_min": 24.8,
+      "elevation_m": 32.0,
+      "avg_hr": 146,
+      "max_hr": 175,
+      "aerobic_te": 2.5999999046325684,
+      "anaerobic_te": 0.0,
+      "training_load": 54.66893005371094,
+      "rpe": null,
+      "body_battery_diff": -5,
+      "activity_id": 25504697856
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Saguenay Course à pied",
+      "type": "Course à pied",
+      "distance_km": 2.76,
+      "duration_min": 15.1,
+      "elevation_m": 32.0,
+      "avg_hr": 149,
+      "max_hr": 180,
+      "aerobic_te": 2.299999952316284,
+      "anaerobic_te": 0.0,
+      "training_load": 42.8109130859375,
+      "rpe": null,
+      "body_battery_diff": -5,
+      "activity_id": 25512690472
     }
   ],
   "wellness_monthly": [
@@ -11664,14 +11696,26 @@
     },
     {
       "date": "2026-12-25",
-      "readiness_score": 60,
+      "readiness_score": 50,
       "sleep_score": 82,
       "level": "MODERATE",
       "hrv": 72,
       "hrv_weekly_avg": 63,
-      "acute_load": 641,
+      "acute_load": 753,
       "chronic_load": 488.8,
       "acwr": 1.31,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-26",
+      "readiness_score": 64,
+      "sleep_score": 98,
+      "level": "MODERATE",
+      "hrv": 80,
+      "hrv_weekly_avg": 67,
+      "acute_load": 680,
+      "chronic_load": 495.6,
+      "acwr": 1.37,
       "acwr_status": "OPTIMAL"
     }
   ],
@@ -13417,10 +13461,18 @@
     {
       "date": "2026-12-25",
       "resting_hr": 57,
-      "stress_avg": 16,
+      "stress_avg": 32,
       "body_battery_charged": 62,
-      "body_battery_drained": 1,
-      "steps": 104
+      "body_battery_drained": 64,
+      "steps": 7719
+    },
+    {
+      "date": "2026-12-26",
+      "resting_hr": 53,
+      "stress_avg": 9,
+      "body_battery_charged": 80,
+      "body_battery_drained": 0,
+      "steps": 44
     }
   ]
 }
