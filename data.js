@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-26",
+    "lastAutoSync": "2026-12-27",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -8127,6 +8127,38 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": -5,
       "activity_id": 25512690472
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Zwift - Explosive Power",
+      "type": "virtual_ride",
+      "distance_km": 60.19,
+      "duration_min": 120.5,
+      "elevation_m": 91.0,
+      "avg_hr": 133,
+      "max_hr": 170,
+      "aerobic_te": 3.0,
+      "anaerobic_te": 0.6000000238418579,
+      "training_load": 88.42359924316406,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25515154184
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Saguenay Marche à pied",
+      "type": "Marche",
+      "distance_km": 5.7,
+      "duration_min": 59.2,
+      "elevation_m": 47.0,
+      "avg_hr": 95,
+      "max_hr": 116,
+      "aerobic_te": 0.8999999761581421,
+      "anaerobic_te": 0.0,
+      "training_load": 11.951751708984375,
+      "rpe": null,
+      "body_battery_diff": -6,
+      "activity_id": 25524579882
     }
   ],
   "wellness_monthly": [
@@ -11721,13 +11753,25 @@ const trainingData = {
     },
     {
       "date": "2026-12-26",
-      "readiness_score": 64,
+      "readiness_score": 50,
       "sleep_score": 98,
       "level": "MODERATE",
       "hrv": 80,
       "hrv_weekly_avg": 67,
-      "acute_load": 680,
+      "acute_load": 793,
       "chronic_load": 495.6,
+      "acwr": 1.37,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-27",
+      "readiness_score": 75,
+      "sleep_score": 90,
+      "level": "HIGH",
+      "hrv": 79,
+      "hrv_weekly_avg": 71,
+      "acute_load": 691,
+      "chronic_load": 502.6,
       "acwr": 1.37,
       "acwr_status": "OPTIMAL"
     }
@@ -13482,10 +13526,18 @@ const trainingData = {
     {
       "date": "2026-12-26",
       "resting_hr": 53,
-      "stress_avg": 9,
-      "body_battery_charged": 80,
-      "body_battery_drained": 0,
-      "steps": 44
+      "stress_avg": 28,
+      "body_battery_charged": 90,
+      "body_battery_drained": 74,
+      "steps": 5236
+    },
+    {
+      "date": "2026-12-27",
+      "resting_hr": 54,
+      "stress_avg": 17,
+      "body_battery_charged": 66,
+      "body_battery_drained": 25,
+      "steps": 7738
     }
   ]
 };
