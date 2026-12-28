@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-27",
+    "lastAutoSync": "2026-12-28",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -8159,6 +8159,38 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": -6,
       "activity_id": 25524579882
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Zwift - Foundation",
+      "type": "virtual_ride",
+      "distance_km": 29.22,
+      "duration_min": 60.5,
+      "elevation_m": 152.0,
+      "avg_hr": 128,
+      "max_hr": 142,
+      "aerobic_te": 2.200000047683716,
+      "anaerobic_te": 0.0,
+      "training_load": 39.61082458496094,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25526872162
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Zwift - Crit Cross in Watopia",
+      "type": "virtual_ride",
+      "distance_km": 28.91,
+      "duration_min": 60.3,
+      "elevation_m": 84.0,
+      "avg_hr": 132,
+      "max_hr": 154,
+      "aerobic_te": 2.200000047683716,
+      "anaerobic_te": 0.0,
+      "training_load": 36.3331298828125,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25533361147
     }
   ],
   "wellness_monthly": [
@@ -11765,14 +11797,26 @@ const trainingData = {
     },
     {
       "date": "2026-12-27",
-      "readiness_score": 75,
+      "readiness_score": 82,
       "sleep_score": 90,
       "level": "HIGH",
       "hrv": 79,
       "hrv_weekly_avg": 71,
-      "acute_load": 691,
+      "acute_load": 741,
       "chronic_load": 502.6,
       "acwr": 1.37,
+      "acwr_status": "OPTIMAL"
+    },
+    {
+      "date": "2026-12-28",
+      "readiness_score": 76,
+      "sleep_score": 90,
+      "level": "HIGH",
+      "hrv": 79,
+      "hrv_weekly_avg": 74,
+      "acute_load": 663,
+      "chronic_load": 508.3,
+      "acwr": 1.3,
       "acwr_status": "OPTIMAL"
     }
   ],
@@ -13534,10 +13578,18 @@ const trainingData = {
     {
       "date": "2026-12-27",
       "resting_hr": 54,
-      "stress_avg": 17,
-      "body_battery_charged": 66,
-      "body_battery_drained": 25,
-      "steps": 7738
+      "stress_avg": 30,
+      "body_battery_charged": 72,
+      "body_battery_drained": 74,
+      "steps": 10242
+    },
+    {
+      "date": "2026-12-28",
+      "resting_hr": 52,
+      "stress_avg": 26,
+      "body_battery_charged": 68,
+      "body_battery_drained": 42,
+      "steps": 918
     }
   ]
 };
