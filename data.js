@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-29",
+    "lastAutoSync": "2026-12-30",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -8223,6 +8223,54 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25547047748
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Saguenay Course à pied",
+      "type": "Course à pied",
+      "distance_km": 3.43,
+      "duration_min": 20.5,
+      "elevation_m": 24.0,
+      "avg_hr": 144,
+      "max_hr": 164,
+      "aerobic_te": 2.200000047683716,
+      "anaerobic_te": 0.0,
+      "training_load": 40.215301513671875,
+      "rpe": null,
+      "body_battery_diff": -3,
+      "activity_id": 25549197812
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Course en salle",
+      "type": "indoor_running",
+      "distance_km": 6.86,
+      "duration_min": 37.0,
+      "elevation_m": 0,
+      "avg_hr": 159,
+      "max_hr": 191,
+      "aerobic_te": 3.200000047683716,
+      "anaerobic_te": 2.5,
+      "training_load": 155.7226104736328,
+      "rpe": null,
+      "body_battery_diff": -11,
+      "activity_id": 25561009690
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Nat. piscine",
+      "type": "Natation",
+      "distance_km": 1.75,
+      "duration_min": 35.5,
+      "elevation_m": 0,
+      "avg_hr": 121,
+      "max_hr": 153,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.10000000149011612,
+      "training_load": 29.101165771484375,
+      "rpe": null,
+      "body_battery_diff": null,
+      "activity_id": 25558432323
     }
   ],
   "wellness_monthly": [
@@ -11853,14 +11901,26 @@ const trainingData = {
     },
     {
       "date": "2026-12-29",
-      "readiness_score": 44,
+      "readiness_score": 39,
       "sleep_score": 71,
       "level": "LOW",
       "hrv": 74,
       "hrv_weekly_avg": 75,
-      "acute_load": 803,
+      "acute_load": 854,
       "chronic_load": 518.8,
       "acwr": 1.55,
+      "acwr_status": "HIGH"
+    },
+    {
+      "date": "2026-12-30",
+      "readiness_score": 45,
+      "sleep_score": 90,
+      "level": "LOW",
+      "hrv": 82,
+      "hrv_weekly_avg": 76,
+      "acute_load": 928,
+      "chronic_load": 533.4,
+      "acwr": 1.74,
       "acwr_status": "HIGH"
     }
   ],
@@ -13638,10 +13698,18 @@ const trainingData = {
     {
       "date": "2026-12-29",
       "resting_hr": 54,
-      "stress_avg": 24,
-      "body_battery_charged": 69,
-      "body_battery_drained": 38,
-      "steps": 2262
+      "stress_avg": 31,
+      "body_battery_charged": 78,
+      "body_battery_drained": 65,
+      "steps": 7591
+    },
+    {
+      "date": "2026-12-30",
+      "resting_hr": 53,
+      "stress_avg": 26,
+      "body_battery_charged": 67,
+      "body_battery_drained": 68,
+      "steps": 11396
     }
   ]
 };
