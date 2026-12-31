@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-30",
+    "lastAutoSync": "2026-12-31",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -8271,6 +8271,22 @@ const trainingData = {
       "rpe": null,
       "body_battery_diff": null,
       "activity_id": 25558432323
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Saguenay Ski de fond classique",
+      "type": "cross_country_skiing_ws",
+      "distance_km": 3.88,
+      "duration_min": 21.8,
+      "elevation_m": 82.0,
+      "avg_hr": 137,
+      "max_hr": 174,
+      "aerobic_te": 2.200000047683716,
+      "anaerobic_te": 2.299999952316284,
+      "training_load": 80.02883911132812,
+      "rpe": null,
+      "body_battery_diff": -5,
+      "activity_id": 25569734485
     }
   ],
   "wellness_monthly": [
@@ -11913,14 +11929,26 @@ const trainingData = {
     },
     {
       "date": "2026-12-30",
-      "readiness_score": 45,
+      "readiness_score": 51,
       "sleep_score": 90,
-      "level": "LOW",
+      "level": "MODERATE",
       "hrv": 82,
       "hrv_weekly_avg": 76,
       "acute_load": 928,
       "chronic_load": 533.4,
       "acwr": 1.74,
+      "acwr_status": "HIGH"
+    },
+    {
+      "date": "2026-12-31",
+      "readiness_score": 46,
+      "sleep_score": 83,
+      "level": "LOW",
+      "hrv": 70,
+      "hrv_weekly_avg": 76,
+      "acute_load": 858,
+      "chronic_load": 545.0,
+      "acwr": 1.57,
       "acwr_status": "HIGH"
     }
   ],
@@ -13706,10 +13734,18 @@ const trainingData = {
     {
       "date": "2026-12-30",
       "resting_hr": 53,
-      "stress_avg": 26,
+      "stress_avg": 36,
       "body_battery_charged": 67,
-      "body_battery_drained": 68,
-      "steps": 11396
+      "body_battery_drained": 88,
+      "steps": 13167
+    },
+    {
+      "date": "2026-12-31",
+      "resting_hr": 54,
+      "stress_avg": 21,
+      "body_battery_charged": 67,
+      "body_battery_drained": 27,
+      "steps": 5064
     }
   ]
 };
