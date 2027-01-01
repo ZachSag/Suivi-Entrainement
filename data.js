@@ -15,7 +15,7 @@ const trainingData = {
   "meta": {
     "athlete": "Zachary Desbiens",
     "lastUpdated": "2026-08-03",
-    "lastAutoSync": "2026-12-31",
+    "lastAutoSync": "2027-01-01",
     "note": "Source de vérité JSON. data.js est généré à partir de ce fichier par scripts/build_data_js.py — ne pas éditer data.js directement."
   },
   "strava_history": [
@@ -11941,15 +11941,27 @@ const trainingData = {
     },
     {
       "date": "2026-12-31",
-      "readiness_score": 46,
+      "readiness_score": 50,
       "sleep_score": 83,
-      "level": "LOW",
+      "level": "MODERATE",
       "hrv": 70,
       "hrv_weekly_avg": 76,
       "acute_load": 858,
       "chronic_load": 545.0,
       "acwr": 1.57,
       "acwr_status": "HIGH"
+    },
+    {
+      "date": "2027-01-01",
+      "readiness_score": 1,
+      "sleep_score": 17,
+      "level": "POOR",
+      "hrv": 48,
+      "hrv_weekly_avg": 72,
+      "acute_load": 701,
+      "chronic_load": 550.6,
+      "acwr": 1.27,
+      "acwr_status": "OPTIMAL"
     }
   ],
   "fitness_age_recent": [
@@ -13742,10 +13754,18 @@ const trainingData = {
     {
       "date": "2026-12-31",
       "resting_hr": 54,
-      "stress_avg": 21,
+      "stress_avg": 34,
       "body_battery_charged": 67,
-      "body_battery_drained": 27,
-      "steps": 5064
+      "body_battery_drained": 65,
+      "steps": 6267
+    },
+    {
+      "date": "2027-01-01",
+      "resting_hr": 57,
+      "stress_avg": 40,
+      "body_battery_charged": 17,
+      "body_battery_drained": 20,
+      "steps": 2006
     }
   ]
 };
